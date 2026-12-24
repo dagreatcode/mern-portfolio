@@ -27,7 +27,7 @@
   "homepage": "https://github.com/dagreatcode/mern-portfolio#readme",
   "dependencies": {
     "@fortawesome/fontawesome-free": "^5.15.2",
-    "axios": "^0.21.1",
+    "axios": "^0.36.0",
     "bootstrap": "^4.6.0",
     "dotenv": "^8.2.0",
     "emailjs-com": "^2.6.4",
